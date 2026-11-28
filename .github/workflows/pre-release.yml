@@ -4,11 +4,11 @@ on:
     tags:
       - 'v*-beta' # Push events to matching v*-beta, i.e. v1.0-beta, v20.15.10-beta
 
-name: Upload Release Asset
+name: Upload Release Asset Pre
 
 jobs:
   build:
-    name: Upload Release Asset
+    name: Upload Release Asset Pre
     runs-on: ubuntu-latest
     permissions:
       contents: write
